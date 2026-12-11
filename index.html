@@ -125,9 +125,18 @@ AI training work
 </section>
 
 <footer style="border-top: 1px solid #DDDDDD">
-<div style="max-width: 1120px; margin: 0 auto; padding: 28px 24px; font-size: 14px; line-height: 1.5; color: #555555">A personal referral page. Not made by or affiliated with DataAnnotation. Pay rates and details come from DataAnnotation's published information and may change.</div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 28px 24px; font-size: 14px; line-height: 1.5; color: #555555; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: flex-end">
+<div style="flex: 1 1 400px">A personal referral page. Not made by or affiliated with DataAnnotation. Pay rates and details come from DataAnnotation's published information and may change.</div>
+<div id="n" aria-hidden="true" style="font-variant-numeric: tabular-nums; color: #8A8A8A"></div>
+</div>
 </footer>
 
 </div>
+<script>
+fetch('https://countapi.mileshilliard.com/api/v1/hit/trainaiathome_github_io_home_v1')
+  .then(function (r) { return r.json(); })
+  .then(function (d) { var v = parseInt(d.value, 10); if (!isNaN(v)) document.getElementById('n').textContent = v.toLocaleString('en-US'); })
+  .catch(function () {});
+</script>
 </body>
 </html>
